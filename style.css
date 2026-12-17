@@ -1,8 +1,24 @@
 body {
     font-family: Arial, sans-serif;
     font-size: 18px;
+    background-color: #f0f2f5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 input, button {
     font-family: Arial, sans-serif;
     font-size: 18px;
+}
+.caixa {
+    background-color: #ffffff;
+    max-width: 340px;
+    padding: 33px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.caixa h2 {
+    margin-top: 0;
 }
