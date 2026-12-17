@@ -5,29 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formulário</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </head>
 <body>
     <div class="caixa">
-    <h2>Cadastro</h2>
-    <form action="#" method="post">
+        <h2>Cadastro</h2>
+        <form id="emailForm" action="#" method="post">
+            <p>
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" required>
+            </p>
+            <p>
+            <label for="emailInput">Qual o seu e-mail?</label><br>
+            <input type="email" id="emailInput" name="email"
+                placeholder="Digite seu e-mail" required>
+            </p>
+            <p id="resultMessage"></p>
+            <p>
+              <label for="numero">Número:</label><br>
+              <input type="tel" id="numero" name="numero"
+            inputmode="numeric"
+           pattern="[0-9]{1,13}"
+          maxlength="13"
+          oninput="this.value = this.value.replace(/[^0-9]/g, '')"
+          required>
+            </p>
         <p>
-            <label for="nome">Nome:</label><br>
-            <input type="text" id="nome" name="nome" required>
-        </p>
-        <p>
-            <label for="email">E-mail:</label><br>
-            <input type="email" id="email" name="email" required>
-        </p>
-        <label for="numero">Número:</label><br>
-<input type="tel" id="numero" name="numero" inputmode="numeric" pattern="[0-9]{1,13}" 
-maxlength="13" oninput="this.value = this.value.replace(/[^0-9]/g, '')" required>
-        <p>
-            <label for="idade">Idade:</label><br>
-            <input type="number" id="idade" name="idade" min="0" oninput="this.value = this.value.slice(0, 3)" required>
-        </p>
-        <button type="submit">Enviar</button>
-    </form>
+    <label for="idade">Idade:</label><br>
+      <input type="number" id="idade" name="idade"
+            min="0"
+             oninput="this.value = this.value.slice(0, 3)"
+         required>
+      </p>
+            <button type="submit">Enviar</button>
+        </form>
     </div>
 </body>
 </html>
