@@ -24,7 +24,7 @@
 maxlength="13" oninput="this.value = this.value.replace(/[^0-9]/g, '')" required>
         <p>
             <label for="idade">Idade:</label><br>
-            <input type="number" id="idade" name="idade" min="0" required>
+            <input type="number" id="idade" name="idade" min="0" oninput="this.value = this.value.slice(0, 3)" required>
         </p>
         <button type="submit">Enviar</button>
     </form>
